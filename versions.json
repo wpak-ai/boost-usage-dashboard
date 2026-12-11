@@ -1,7 +1,8 @@
 {
   "develop": true,
-  "latest": "v1.92",
+  "latest": "v1.93",
   "versions": [
+    "v1.93",
     "v1.92",
     "v1.91",
     "v1.90"
